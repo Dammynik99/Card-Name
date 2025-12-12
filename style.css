@@ -1,0 +1,128 @@
+:root{
+    --main-color: rgb(34, 1, 1);
+    --body-font: Arial, san-serif;
+    --bg-color: white;
+    --text-color: rgb(23, 3, 3);
+    --body-font: 16px;
+    --gap: 20px;
+    --margin:20px
+
+}
+body{
+    flex-wrap: wrap;
+}
+.scene, .scene-1, .scen, .sce, .sc, .s{
+    perspective: 600px;
+    width: 250px;
+    height: 220px;
+}
+.box-model{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: calc(var(--gap)*4);
+    row-gap: 80px;
+    margin: var(--margin);
+    margin-top:calc(var(--margin)*3);
+    margin-bottom: 100px;
+    
+}
+.card,.the-king, .the-holy{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 2s ease;
+    transform-style: preserve-3d;
+    
+    
+}
+
+.the-guardian, .the-almighty, .the-majesty{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 2s ease;
+    transform-style: preserve-3d;
+}
+
+.scene :hover {
+    
+    transform: rotateX(200deg) ;
+}
+.card_face{
+    position:absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    padding-top: 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+.card_face--Allah{
+    background-color: rgb(3, 3, 41);
+    color: var(--bg-color);
+}
+.card_face--gracious{
+    background-color: rgb(49, 172, 248);
+    color: rgb(2, 2, 16);
+    transform: rotateX(200deg);
+}
+.card_face--merciful{
+    background-color: palevioletred;
+}
+.card_face--king{
+    background-color: var(--text-color);
+    color: blanchedalmond;
+    transform: rotateY(220deg);
+}
+.scene-1 :hover{
+    transform: rotateY(220deg);
+}
+.card_face--holy{
+    background-color: chocolate;
+    color: rgb(40, 16, 16);
+}
+.card_face--peace{
+    background-color: rgb(75, 2, 2);
+    color: wheat;
+    transform: rotateX(220deg);
+}
+.scen :hover{
+    transform: rotateX(220deg);
+}
+.card_face--guarantor{
+    background-color: rgb(42, 4, 78);
+    color: azure;
+}
+.card_face--guardian{
+    background-color: rgb(199, 128, 235);
+    color: rgb(23, 11, 33);
+    transform: rotateY(210deg);
+}
+.sce :hover{
+    transform: rotateY(210deg) ;
+}
+.card_face--almighty{
+    background-color: rgb(9, 51, 9);
+    color: rgb(192, 246, 228);
+}
+.card_face--compeller{
+    background-color: rgb(103, 140, 67);
+    transform: rotateX(200deg);
+}
+.sc :hover{
+    transform: rotateX(200deg);
+}
+.card_face--majesty{
+    background-color: rgb(106, 30, 5);
+    color: rgb(246, 190, 183);
+}
+.card_face--creator{
+    background-color: rgb(247, 187, 163);
+    color:rgb(120, 18, 7) ;
+    transform: rotateY(220deg);
+}
+.s :hover{
+    transform: rotateY(220deg);
+}
